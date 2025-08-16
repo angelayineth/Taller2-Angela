@@ -1,0 +1,58 @@
+[
+  {
+    "id": "1",
+    "titulo": "Ramo sencillo de flores Azules",
+    "descripcion": "Un hermoso ramo compuesto por flores azules de diversas especies. Ideal para decorar tu hogar o regalar en ocasiones especiales.",
+    "urlImagen": "https://i.pinimg.com/736x/a1/8f/0f/a18f0f613e7e81d3d860eea509d750ff.jpg",
+    "mostrarTodo": false
+  },
+  {
+    "id": "2",
+    "titulo": "Rosas blancas",
+    "descripcion": "Un ramo elegante de rosas blancas frescas, símbolo de pureza y amor eterno. Perfecto para bodas, aniversarios o como detalle romántico.",
+    "urlImagen": "https://i.pinimg.com/736x/fd/6c/4f/fd6c4f7cc300a2e5ecfdca385ebd79f5.jpg",
+    "mostrarTodo": false
+  },
+  {
+    "id": "3",
+    "titulo": "Tercer elemento",
+    "descripcion": "Un diseño único con una combinación de flores silvestres y de campo, para aquellos que buscan una opción rústica y natural para cualquier ocasión.",
+    "urlImagen": "https://i.pinimg.com/736x/5f/f3/b5/5ff3b57bd250cc6d270860026cf22508.jpg",
+    "mostrarTodo": false
+  },
+  {
+    "id": "4",
+    "titulo": "Lirios silvestres",
+    "descripcion": "Un ramo de lirios silvestres, con flores grandes y vibrantes que aportan un toque fresco y elegante. Perfecto para decoraciones de eventos especiales.",
+    "urlImagen": "https://i.pinimg.com/736x/f5/22/f1/f522f1a61c378c9b8b16a3f049ce87ab.jpg",
+    "mostrarTodo": false
+  },
+  {
+    "id": "5",
+    "titulo": "Girasoles",
+    "descripcion": "Un ramo alegre y soleado de girasoles, ideales para transmitir felicidad, energía positiva y alegría en cualquier evento o como regalo.",
+    "urlImagen": "https://i.pinimg.com/736x/17/43/a7/1743a792ed6264b6bbb212d780fe9c7b.jpg",
+    "mostrarTodo": false
+  },
+  {
+    "id": "6",
+    "titulo": "Ramo de tulipanes rosa",
+    "descripcion": "Un ramo delicado de tulipanes rosados, un regalo perfecto para ocasiones románticas o para quienes buscan transmitir ternura y belleza.",
+    "urlImagen": "https://i.pinimg.com/736x/19/43/74/194374a135260fe5acbb0f185cc43680.jpg",
+    "mostrarTodo": false
+  },
+  {
+    "id": "7",
+    "titulo": "Lirios y margaritas",
+    "descripcion": "Un elegante ramo de lirios y margaritas que combina la delicadeza de ambos tipos de flores. Perfecto para regalar a seres queridos en cualquier ocasión.",
+    "urlImagen": "https://i.pinimg.com/736x/5e/6f/f1/5e6ff1cf67f14f362bf3f699e7491b7e.jpg",
+    "mostrarTodo": false
+  },
+  {
+    "id": "8",
+    "titulo": "Orquídeas blancas",
+    "descripcion": "Un ramo de orquídeas blancas, símbolo de belleza y elegancia. Ideal para regalar en ocasiones elegantes o como decoración sofisticada.",
+    "urlImagen": "https://i.pinimg.com/736x/d6/ba/2c/d6ba2c7c998445794e8164b6d5c71436.jpg",
+    "mostrarTodo": false
+  }
+]
